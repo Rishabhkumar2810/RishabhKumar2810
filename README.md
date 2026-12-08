@@ -1,114 +1,168 @@
 
-<h1 align="center">Hi 👋, I'm Rishabh Kumar</h1>
+<div align="center">
 
-<h3 align="center">AI/ML Developer | Computer Vision | Full Stack Developer</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:111827,100:064e3b&height=180&section=header&text=RISHABH%20KUMAR&fontSize=48&fontColor=00FFB2&fontAlignY=38&desc=AI%20ENGINEERING%20%2F%20COMPUTER%20VISION%20%2F%20SOFTWARE&descSize=12&descAlignY=60&animation=fadeIn" width="100%"/>
 
-<p align="center">
-  Passionate about building intelligent systems and solving real-world
-  problems through Artificial Intelligence and Machine Learning.
-</p>
+<br/>
 
-<p align="center">
-  <a href="https://github.com/Rishabhkumar2810">
-    <img src="https://komarev.com/ghpvc/?username=Rishabhkumar2810&label=Profile%20Views&color=blueviolet&style=flat" />
-  </a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=00FFB2&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems.;Turning+Ideas+Into+Working+Solutions.;Exploring+the+Future+of+AI.;Code.+Experiment.+Innovate." />
 
----
+<br/>
 
-## 🚀 About Me
+`AI / ML DEVELOPER` &nbsp; `COMPUTER VISION` &nbsp; `FULL STACK`
 
-- 🎓 B.Tech Computer Science & Engineering student at PSIT, Kanpur.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 👁️ Working with Computer Vision, YOLO, NLP and Deep Learning.
-- 💻 Experienced in Python, C++, React.js and FastAPI.
-- 🧠 Solved 550+ problems on LeetCode.
-- 🏆 Winner of Protech 2025 and TechExpo 2025.
-- 🌱 Exploring advanced AI systems and real-world applications.
+<br/>
+
+[GitHub](https://github.com/Rishabhkumar2810) 
+&nbsp; ◈ &nbsp;
+[LeetCode](https://leetcode.com/u/Rishabhkumar11/)
+
+</div>
 
 ---
 
-## 🛠️ Technical Skills
+### `01 // IDENTITY`
 
-| Category | Technologies |
-|---|---|
-| Languages | Python, C++, C, JavaScript, SQL |
-| AI / ML | PyTorch, TensorFlow, Scikit-learn |
-| Computer Vision | YOLO, OpenCV, Image Processing |
-| NLP & GenAI | NLP, LLMs, RAG, Embeddings |
-| Web Development | React.js, Node.js, Express.js, FastAPI |
-| Databases | PostgreSQL, MongoDB, MySQL |
-| Tools | Git, GitHub, Docker, Ollama, VS Code |
+```python
+class RishabhKumar:
 
----
+    role = "AI/ML Developer"
+    education = "B.Tech CSE | PSIT Kanpur"
 
-## 💻 Featured Projects
+    interests = [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Computer Vision",
+        "Deep Learning",
+        "Generative AI",
+        "Full Stack Development"
+    ]
 
-### 🚁 SwarmRescue – AI-Powered Aerial Search & Rescue System
+    currently_building = [
+        "AI-powered security systems",
+        "Computer vision applications",
+        "Intelligent real-world solutions"
+    ]
 
-**Tech Stack:** Python | YOLOv8 | Computer Vision | FastAPI | WebSockets
+    philosophy = "Build things that solve real problems."
+```
 
-- Developed an AI-powered object detection system to identify people and fire in aerial images.
-- Prepared and processed 10,000+ aerial images for model training and evaluation.
-- Integrated FastAPI and WebSockets for real-time inference and telemetry communication.
+### `02 // ENGINEERING ARSENAL`
 
-### 🛡️ SecureShield AI – AI-Based Android Security Analysis System
+<div align="center">
 
-**Tech Stack:** Python | PyTorch | ML | Embeddings | RAG | Ollama
+**LANGUAGES**
 
-- Developed an AI-powered Android application security analysis pipeline.
-- Processed 10,000+ security records for machine learning and semantic analysis.
-- Integrated embeddings, RAG and local LLM inference to generate contextual security insights.
+<img src="https://skillicons.dev/icons?i=python,cpp,c,js,sql&theme=dark"/>
 
-### 🎨 NST-Adain – Neural Style Transfer Application
+**AI / MACHINE LEARNING**
 
-**Tech Stack:** PyTorch | FastAPI | Next.js | React.js | Computer Vision
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark"/>
 
-- Developed a neural style transfer application for artistic image transformation.
-- Built a FastAPI inference backend and integrated it with a Next.js frontend.
-- Experimented with 5,000+ images for model development and optimization.
+**DEVELOPMENT**
 
----
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi&theme=dark"/>
 
-## 📊 GitHub Analytics
+**DATABASES & TOOLS**
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Rishabhkumar2810&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rishabhkumar2810&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,docker,git,github,vscode&theme=dark"/>
 
-<p align="center">
-  <img width="65%" src="https://streak-stats.demolab.com?user=Rishabhkumar2810&theme=tokyonight&hide_border=true" />
-</p>
+</div>
 
 ---
 
-## 🏆 Achievements & Certifications
+### `03 // ACTIVE MISSIONS`
 
-- 🥇 Winner – Protech 2025
-- 🥇 Winner – TechExpo 2025
-- ⭐ 4-Star Problem Solving – HackerRank
-- 💡 550+ Problems Solved – LeetCode
-- 🎓 Machine Learning Specialization – Stanford Online / Coursera (May 2026)
+<table>
+<tr>
+<td width="50%">
+
+<h3>🚁 SwarmRescue</h3>
+
+**AI-Powered Aerial Search & Rescue**
+
+YOLO-based person and fire detection for aerial rescue operations.
+
+`YOLO` `Python` `OpenCV` `FastAPI` `WebSockets`
+
+</td>
+<td width="50%">
+
+<h3>🛡️ SecureShield AI</h3>
+
+**Android Security Intelligence**
+
+AI-assisted Android application security analysis using static evidence, embeddings and local LLMs.
+
+`PyTorch` `RAG` `Ollama` `Python`
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+<h3>🎨 NST-Adain</h3>
+
+**Neural Style Transfer Engine**
+
+An image transformation application using deep learning with an integrated web interface.
+
+`PyTorch` `FastAPI` `Next.js` `React`
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📈 Contribution Activity
+### `04 // PERFORMANCE MONITOR`
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rishabhkumar2810&theme=tokyo-night&hide_border=true" width="100%"/>
-</p>
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Rishabhkumar2810&show_icons=true&theme=transparent&hide_border=true&title_color=00FFB2&icon_color=00FFB2&text_color=C9D1D9&rank_icon=github" width="49%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rishabhkumar2810&layout=compact&theme=transparent&hide_border=true&title_color=00FFB2&text_color=C9D1D9" width="41%"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Rishabhkumar2810&theme=transparent&hide_border=true&ring=00FFB2&fire=00FFB2&currStreakLabel=00FFB2" width="70%"/>
+
+</div>
 
 ---
 
-## 🔗 Connect With Me
+### `05 // ACHIEVEMENT LOG`
 
-<p align="center">
-  <a href="https://github.com/Rishabhkumar2810">GitHub</a> •
-  <a href="https://leetcode.com/u/Rishabhkumar11/">LeetCode</a>
-</p>
+<div align="center">
 
-<p align="center">
-  <b>Building. Learning. Innovating. 🚀</b>
-</p>
+| MILESTONE | STATUS |
+|:---|:---:|
+| LeetCode Problems Solved | **550+** |
+| HackerRank Problem Solving | **4 Stars** |
+| Protech 2025 | **WINNER** |
+| TechExpo 2025 | **WINNER** |
+| Stanford ML Specialization | **COMPLETED** |
 
+</div>
+
+---
+
+### `06 // CONTRIBUTION FREQUENCY`
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rishabhkumar2810&bg_color=050816&color=00FFB2&line=00FFB2&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### `SYSTEM STATUS: ALWAYS LEARNING`
+
+**Think Deeply. Build Intelligently. Ship Consistently.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,100:050816&height=100&section=footer"/>
+
+</div>
